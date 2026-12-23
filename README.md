@@ -1,7 +1,7 @@
 # Weather App Frontend
 
 Frontend for a weather application, built during my internship at DiplomatTech.
-The backend is in [weatherAPI](https://github.com/franogugic/weatherAPI).
+The backend is in [weatherAPI-internship](https://github.com/franogugic/weatherAPI-internship).
 
 ## Features
 
@@ -18,7 +18,7 @@ React, TypeScript, Vite, Tailwind CSS, Zustand, Chart.js, Google Maps, i18next
 
 ## Run
 
-You need Node.js and the [backend](https://github.com/franogugic/weatherAPI) running.
+You need Node.js and the [backend](https://github.com/franogugic/weatherAPI-internship) running.
 
 Create a `.env` file:
 
